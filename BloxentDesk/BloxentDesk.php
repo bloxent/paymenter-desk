@@ -39,7 +39,7 @@ use function Livewire\on;
 #[ExtensionMeta(
     name: 'Desk',
     description: 'A contact page, reports that find the server they are about by themselves, and notes, labels and things to do for your team.',
-    version: '1.0.0',
+    version: '1.0.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-desk',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cmVjdCB4PSIyNiIgeT0iMTAiIHdpZHRoPSI3NiIgaGVpZ2h0PSI2NiIgcng9IjExIiBmaWxsPSIjRUFFNkZDIi8+PHJlY3QgeD0iNDAiIHk9IjI2IiB3aWR0aD0iMzQiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiNGMkFCNjIiLz48cmVjdCB4PSI0MCIgeT0iNDIiIHdpZHRoPSI0OCIgaGVpZ2h0PSI4IiByeD0iNCIgZmlsbD0iI0Q5OEIzRiIvPjxwYXRoIGQ9Ik0xMCA2MmExMCAxMCAwIDAgMSAxMC0xMEgzOGE4IDggMCAwIDEgOCA3QzQ4IDY4IDU0IDczIDY0IDczUzgwIDY4IDgyIDU5YTggOCAwIDAgMSA4LTdIMTA4YTEwIDEwIDAgMCAxIDEwIDEwVjEwMmExNiAxNiAwIDAgMS0xNiAxNkgyNkExNiAxNiAwIDAgMSAxMCAxMDJaIiBmaWxsPSIjOEU4N0UwIi8+PHJlY3QgeD0iMjYiIHk9IjkyIiB3aWR0aD0iNzYiIGhlaWdodD0iOSIgcng9IjQuNSIgZmlsbD0iIzU3NTE5OSIvPjwvc3ZnPgo=',
